@@ -4,7 +4,26 @@ public class Ticket {
 
     private String userName;
     private int ticketId;
+    private int row;
+    private int seat;
     private String src;
+
+    public int getRow() {
+        return row;
+    }
+
+    public void setRow(int row) {
+        this.row = row;
+    }
+
+    public int getSeat() {
+        return seat;
+    }
+
+    public void setSeat(int seat) {
+        this.seat = seat;
+    }
+
     private String dest;
     private String dateOfTravel;
     private Train train;
@@ -100,27 +119,34 @@ public class Ticket {
         }
     }
 
+    // seat label in ticket
+    public String getSeatLabel() {
+        return String.format("R%d-S%d", row, seat);
+    }
+
     // Display Ticket Information
     public String getTicketInfo(int i) {
 
         String route = String.format("%s -> %s", src, dest);
 
         return String.format("""
-            +------------------------------------------------+
-            |                 TRAVEL TICKET < %d >           |
-            +------------------------------------------------+
-            |                                                |
-            |   Ticket ID : %-30s   |
-            |   User Name : %-30s   |
-            |   Route     : %-30s   |
-            |   Train     : %-30s   |
-            |   Date      : %-30s   |
-            |   Status    : %-30s   |
-            |                                                |
-            +------------------------------------------------+
-            |   Have a safe and smooth journey!              |
-            +------------------------------------------------+
-            """, i, ticketId, userName, route,train.getTrainName() , dateOfTravel, status);
+        +--------------------------------------------------------------------+
+        |                      TRAVEL TICKET < %d >                           |
+        +--------------------------------------------------------------------+
+        |                                                                    |
+        |   Ticket ID : %-50s   |
+        |   User Name : %-50s   |
+        |   Route     : %-50s   |
+        |   Train     : %-50s   |
+        |   Seat      : %-50s   |
+        |   Date      : %-50s   |
+        |   Status    : %-50s   |
+        |                                                                    |
+        +--------------------------------------------------------------------+
+        |   Have a safe and smooth journey!                  IRCTC 🙏        |
+        +--------------------------------------------------------------------+
+        """, i, ticketId, userName, route, train.getTrainName(), getSeatLabel(), dateOfTravel, status);
     }
+
 }
 

@@ -15,27 +15,57 @@ public class TrainService {
     private static final String TRAIN_DB_PATH = "src/main/java/ticket/booking/localDb/train.json";
 
     public TrainService() throws IOException {
+        if (trainList == null) {
+            trainList = loadTrains();
+        }
+    }
+
+    public List<Train> loadTrains() throws IOException {
         File trains = new File(TRAIN_DB_PATH);
-        trainList = objectMapper.readValue(trains, new TypeReference<List<Train>>() {});
+        if (!trains.exists() || trains.length() == 0) {
+            return new ArrayList<>();
+        }
+        List<Train> loaded = objectMapper.readValue(trains, new TypeReference<List<Train>>() {});
+        return loaded != null ? loaded : new ArrayList<>();
+    }
+
+    public void saveTrainListToFile() throws IOException {
+        File file = new File(TRAIN_DB_PATH);
+        File parent = file.getParentFile();
+        if (parent != null && !parent.exists()) {
+            parent.mkdirs();
+        }
+        objectMapper.writeValue(file, trainList);
+    }
+
+    public void updateTrainSeats(Train updatedTrain) throws IOException {
+        if (updatedTrain == null || trainList == null) {
+            return;
+        }
+        for (int i = 0; i < trainList.size(); i++) {
+            if (trainList.get(i).getTrainId() == updatedTrain.getTrainId()) {
+                trainList.get(i).setSeats(updatedTrain.getSeats());
+                break;
+            }
+        }
+        saveTrainListToFile();
     }
 
     public List<Train> getTrains(String src, String dest) {
         return trainList.stream().filter(train -> validTrain(train, src, dest)).collect(Collectors.toList());
     }
 
-    // Get all available trains
     public List<Train> getTrains() {
         return new ArrayList<>(trainList);
     }
 
-    // Get a specific train using its trainId
     public Optional<Train> getTrainById(int trainId) {
         return trainList.stream()
-                .filter(train -> train.getTrainId() == (trainId))
+                .filter(train -> train.getTrainId() == trainId)
                 .findFirst();
     }
 
-    public  void printCoachSeats3x2(List<List<Integer>> seats) {
+    public void printCoachSeats3x2(List<List<Integer>> seats) {
         System.out.println("\n================ COACH SEAT MAP (3-2) ================");
         System.out.println("Legend:  [ ] = Available    [X] = Booked");
         System.out.println("         --- LEFT (3) ---         --- RIGHT (2) ---");
@@ -47,7 +77,6 @@ public class TrainService {
             System.out.printf(" %-2d   ", r);
 
             for (int s = 0; s < rowSeats.size(); s++) {
-                // Insert aisle separator after the 3-seat side (index 2)
                 if (s == 3) {
                     System.out.print("  ||  ");
                 }
@@ -55,7 +84,6 @@ public class TrainService {
                 boolean isBooked = rowSeats.get(s) != null && rowSeats.get(s) == 1;
                 String cell = isBooked ? "[X]" : "[ ]";
 
-                // Extra spacing on the 2-seat side so both blocks align cleanly
                 if (s < 3) {
                     System.out.printf("%-8s", cell);
                 } else {
@@ -68,10 +96,30 @@ public class TrainService {
     }
 
     private boolean validTrain(Train train, String source, String destination) {
+        if (train == null || source == null || destination == null) {
+            return false;
+        }
         List<String> stationOrder = train.getStations();
+        if (stationOrder == null || stationOrder.isEmpty()) {
+            return false;
+        }
 
-        int sourceIndex = stationOrder.indexOf(source.toLowerCase());
-        int destinationIndex = stationOrder.indexOf(destination.toLowerCase());
+        String normalizedSource = source.trim().toLowerCase();
+        String normalizedDest = destination.trim().toLowerCase();
+
+        int sourceIndex = -1;
+        int destinationIndex = -1;
+        for (int i = 0; i < stationOrder.size(); i++) {
+            String st = stationOrder.get(i);
+            if (st == null) continue;
+            String lowerSt = st.toLowerCase();
+            if (lowerSt.equals(normalizedSource)) {
+                sourceIndex = i;
+            }
+            if (lowerSt.equals(normalizedDest)) {
+                destinationIndex = i;
+            }
+        }
 
         return sourceIndex != -1 && destinationIndex != -1 && sourceIndex < destinationIndex;
     }

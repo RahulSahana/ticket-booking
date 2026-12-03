@@ -1,6 +1,7 @@
 
 package ticket.booking.entities;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import java.util.List;
 import java.util.Map;
@@ -82,6 +83,7 @@ public class Train {
         this.stations = stations;
     }
 
+    @JsonIgnore
     public String getTrainInfo() {
         return String.format(
                 "TrainId: %s, TrainNo: %d, TrainName: %s",
