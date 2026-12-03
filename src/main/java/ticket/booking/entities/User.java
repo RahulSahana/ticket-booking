@@ -52,14 +52,19 @@ public class User {
     }
 
     public static void printTickets() {
+        if (ticketsBooked.isEmpty()) System.out.println("No tickets booked");
         for (Ticket ticket : ticketsBooked) {
             int i=ticket.getTicketId();
             System.out.println(ticket.getTicketInfo(i));
         }
     }
 
-    public void setTicketsBooked(List<Ticket> ticketsBooked) {
-        User.ticketsBooked = ticketsBooked;
+    public  void setTicketsBooked(List<Ticket> ticketsBooked) {
+        this.ticketsBooked = ticketsBooked;
+    }
+
+    public void setTicketBooked(Ticket ticket) {
+        User.ticketsBooked.add(ticket);
     }
 
     public String getUserId() {

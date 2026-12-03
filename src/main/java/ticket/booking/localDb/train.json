@@ -1,7 +1,8 @@
 [
   {
-    "train_id": "1",
+    "train_id": 1,
     "train_no": 22301,
+    "train_name": "Howrah - New Jalpaiguri Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -26,8 +27,9 @@
     ]
   },
   {
-    "train_id": "2",
+    "train_id": 2,
     "train_no": 22302,
+    "train_name": "New Jalpaiguri - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -52,8 +54,9 @@
     ]
   },
   {
-    "train_id": "3",
+    "train_id": 3,
     "train_no": 22895,
+    "train_name": "Howrah - Puri Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -84,8 +87,9 @@
     ]
   },
   {
-    "train_id": "4",
+    "train_id": 4,
     "train_no": 22896,
+    "train_name": "Puri - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -116,8 +120,9 @@
     ]
   },
   {
-    "train_id": "5",
+    "train_id": 5,
     "train_no": 22347,
+    "train_name": "Howrah - Patna Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -150,8 +155,9 @@
     ]
   },
   {
-    "train_id": "6",
+    "train_id": 6,
     "train_no": 22348,
+    "train_name": "Patna - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -184,8 +190,9 @@
     ]
   },
   {
-    "train_id": "7",
+    "train_id": 7,
     "train_no": 20897,
+    "train_name": "Howrah - Ranchi Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -210,8 +217,9 @@
     ]
   },
   {
-    "train_id": "8",
+    "train_id": 8,
     "train_no": 20898,
+    "train_name": "Ranchi - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -236,8 +244,9 @@
     ]
   },
   {
-    "train_id": "9",
+    "train_id": 9,
     "train_no": 20871,
+    "train_name": "Howrah - Rourkela Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -260,8 +269,9 @@
     ]
   },
   {
-    "train_id": "10",
+    "train_id": 10,
     "train_no": 20872,
+    "train_name": "Rourkela - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -284,8 +294,9 @@
     ]
   },
   {
-    "train_id": "11",
+    "train_id": 11,
     "train_no": 22303,
+    "train_name": "Howrah - Gaya Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -310,8 +321,9 @@
     ]
   },
   {
-    "train_id": "12",
+    "train_id": 12,
     "train_no": 22304,
+    "train_name": "Gaya - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -336,8 +348,9 @@
     ]
   },
   {
-    "train_id": "13",
+    "train_id": 13,
     "train_no": 22309,
+    "train_name": "Howrah - Jamalpur Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],
@@ -370,8 +383,9 @@
     ]
   },
   {
-    "train_id": "14",
+    "train_id": 14,
     "train_no": 22310,
+    "train_name": "Jamalpur - Howrah Vande Bharat Express",
     "seats": [
       [0, 0, 0, 0, 0],
       [0, 0, 0, 0, 0],

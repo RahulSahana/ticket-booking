@@ -1,21 +1,31 @@
+
 package ticket.booking.entities;
 
-import java.util.ArrayList;
-import java.util.Arrays;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import java.util.List;
 import java.util.Map;
 
 public class Train {
-    private String trainId;
-    private String trainNo;
+
+    @JsonProperty("train_id")
+    private int trainId;
+
+    @JsonProperty("train_no")
+    private int trainNo;
+
+    @JsonProperty("train_name")
     private String trainName;
+
     private List<List<Integer>> seats;
+
+    @JsonProperty("station_times")
     private Map<String, String> stationTimes;
+
     private List<String> stations;
 
     public Train() {}
 
-    public Train(String trainId, String trainNo, String trainName, List<List<Integer>> seats, Map<String, String> stationTimes, List<String> stations) {
+    public Train(int trainId, int trainNo, String trainName, List<List<Integer>> seats, Map<String, String> stationTimes, List<String> stations) {
         this.trainId = trainId;
         this.trainNo = trainNo;
         this.trainName = trainName;
@@ -24,19 +34,19 @@ public class Train {
         this.stations = stations;
     }
 
-    public String getTrainId() {
+    public int getTrainId() {
         return trainId;
     }
 
-    public void setTrainId(String trainId) {
+    public void setTrainId(int trainId) {
         this.trainId = trainId;
     }
 
-    public String getTrainNo() {
+    public int getTrainNo() {
         return trainNo;
     }
 
-    public void setTrainNo(String trainNo) {
+    public void setTrainNo(int trainNo) {
         this.trainNo = trainNo;
     }
 
@@ -73,6 +83,9 @@ public class Train {
     }
 
     public String getTrainInfo() {
-        return String.format("TrainId: %s, TrainNo: %s, TrainName: %s", trainId, trainNo, trainName);
+        return String.format(
+                "TrainId: %s, TrainNo: %d, TrainName: %s",
+                trainId, trainNo, trainName
+        );
     }
 }

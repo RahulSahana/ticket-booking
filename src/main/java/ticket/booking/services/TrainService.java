@@ -1,26 +1,38 @@
 package ticket.booking.services;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import ticket.booking.entities.Train;
 
 import java.io.File;
+import java.io.IOException;
 import java.util.*;
 import java.util.stream.Collectors;
 
 public class TrainService {
-    private List<Train> trainList;
+    private static List<Train> trainList;
     private ObjectMapper objectMapper = new ObjectMapper();
-    private static final String TRAIN_DB_PATH = "../localDb/train.json";
+    private static final String TRAIN_DB_PATH = "src/main/java/ticket/booking/localDb/train.json";
 
-    public TrainService() throws JsonProcessingException {
+    public TrainService() throws IOException {
         File trains = new File(TRAIN_DB_PATH);
-        trainList = objectMapper.readValue(TRAIN_DB_PATH, new TypeReference<List<Train>>() {});
+        trainList = objectMapper.readValue(trains, new TypeReference<List<Train>>() {});
     }
 
     public List<Train> getTrains(String src, String dest) {
         return trainList.stream().filter(train -> validTrain(train, src, dest)).collect(Collectors.toList());
+    }
+
+    // Get all available trains
+    public List<Train> getTrains() {
+        return new ArrayList<>(trainList);
+    }
+
+    // Get a specific train using its trainId
+    public Optional<Train> getTrainById(int trainId) {
+        return trainList.stream()
+                .filter(train -> train.getTrainId() == (trainId))
+                .findFirst();
     }
 
     public  void printCoachSeats3x2(List<List<Integer>> seats) {

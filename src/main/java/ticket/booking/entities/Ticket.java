@@ -2,7 +2,7 @@ package ticket.booking.entities;
 
 public class Ticket {
 
-    private String userId;
+    private String userName;
     private int ticketId;
     private String src;
     private String dest;
@@ -11,10 +11,10 @@ public class Ticket {
     private TicketStatus status;
 
     // Parameterized Constructor
-    public Ticket(String userId, int ticketId, String src,
+    public Ticket(String userName, int ticketId, String src,
                   String dest, String dateOfTravel, Train train) {
 
-        this.userId = userId;
+        this.userName = userName;
         this.ticketId = ticketId;
         this.src = src;
         this.dest = dest;
@@ -30,12 +30,12 @@ public class Ticket {
 
     // Getters and Setters
 
-    public String getUserId() {
-        return userId;
+    public String getUserName() {
+        return userName;
     }
 
-    public void setUserId(String userId) {
-        this.userId = userId;
+    public void setUserName(String userName) {
+        this.userName = userName;
     }
 
     public int getTicketId() {
@@ -111,15 +111,16 @@ public class Ticket {
             +------------------------------------------------+
             |                                                |
             |   Ticket ID : %-30s   |
-            |   User ID   : %-30s   |
+            |   User Name : %-30s   |
             |   Route     : %-30s   |
+            |   Train     : %-30s   |
             |   Date      : %-30s   |
             |   Status    : %-30s   |
             |                                                |
             +------------------------------------------------+
             |   Have a safe and smooth journey!              |
             +------------------------------------------------+
-            """, i, ticketId, userId, route, dateOfTravel, status);
+            """, i, ticketId, userName, route,train.getTrainName() , dateOfTravel, status);
     }
 }
 

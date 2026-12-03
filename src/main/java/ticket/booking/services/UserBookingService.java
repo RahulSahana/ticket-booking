@@ -4,6 +4,7 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import ticket.booking.entities.Ticket;
+import ticket.booking.entities.TicketStatus;
 import ticket.booking.entities.Train;
 import ticket.booking.entities.User;
 import ticket.booking.util.UserServiceUtil;
@@ -14,22 +15,34 @@ import java.util.*;
 
 public class UserBookingService {
     private User user;
-    private List<User> userList;
-    private static final String USERS_PATH = "../localDb/user.json";
+    private List<User> userList = new ArrayList<>();
+    private static final String USERS_PATH = "src/main/java/ticket/booking/localDb/user.json";
     private ObjectMapper objectMapper = new ObjectMapper();
 
     public List<User> loadUsers() throws IOException {
         File users = new File(USERS_PATH);
-        return objectMapper.readValue(users, new TypeReference<List<User>>() {});
+
+        if (!users.exists() || users.length() == 0) {
+            return new ArrayList<>();
+        }
+
+        List<User> usersFromFile = objectMapper.readValue(
+                users,
+                new TypeReference<List<User>>() {}
+        );
+
+        return usersFromFile != null
+                ? usersFromFile
+                : new ArrayList<>();
     }
 
     public UserBookingService(User user) throws IOException {
         this.user = user;
-        userList = loadUsers();
+        this.userList = loadUsers();
     }
 
     public UserBookingService() throws IOException {
-        loadUsers();
+        this.userList = loadUsers();
     }
 
     public Boolean login() {
@@ -52,16 +65,23 @@ public class UserBookingService {
 
     private void saveUserListToFile() throws IOException {
         File file = new File(USERS_PATH);
+
+        File parent = file.getParentFile();
+        if (parent != null && !parent.exists()) {
+            parent.mkdirs();
+        }
+
         objectMapper.writeValue(file, userList);
     }
 
 
-    public Boolean bookTrainSeat(Train train, int row, int seat, String src, String dest) {
+    public Boolean bookTrainSeat(User user1,Train train, int row, int seat, String src, String dest ,String dateOfTravel) {
         List<List<Integer>> seats = train.getSeats();
         if (row >= 0 && row < seats.size() && seat >= 0 && seat < seats.size()) {
             if (seats.get(row).get(seat) == 0) {
                 seats.get(row).set(seat, 1);
                 train.setSeats(seats);
+                addTicket(user1,train,src,dest,dateOfTravel);
                 return Boolean.TRUE; // seat booked successfully
             }else {
                 return Boolean.FALSE; // seat already booked
@@ -69,6 +89,16 @@ public class UserBookingService {
         }else {
             return Boolean.FALSE; // Invalid seat matrix
         }
+    }
+
+    public void addTicket(User user1, Train train, String src, String dest, String dateOfTravel) {
+        Ticket ticket = new Ticket();
+        ticket.setUserName(user1.getName());
+        ticket.setSrc(src);
+        ticket.setDest(dest);
+        ticket.setDateOfTravel(dateOfTravel);
+        ticket.setTrain(train);
+        user1.setTicketBooked(ticket);
     }
 
 
