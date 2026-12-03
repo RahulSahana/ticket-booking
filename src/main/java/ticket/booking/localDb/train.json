@@ -1,0 +1,406 @@
+[
+  {
+    "train_id": "1",
+    "train_no": 22301,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "05:55:00",
+      "bolpur": "07:25:00",
+      "malda": "10:22:00",
+      "barsoi": "11:28:00",
+      "kishanganj": "12:15:00",
+      "njp": "13:30:00"
+    },
+    "stations": [
+      "howrah",
+      "bolpur",
+      "malda",
+      "barsoi",
+      "kishanganj",
+      "njp"
+    ]
+  },
+  {
+    "train_id": "2",
+    "train_no": 22302,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "njp": "14:55:00",
+      "kishanganj": "15:46:00",
+      "barsoi": "16:28:00",
+      "malda": "17:40:00",
+      "bolpur": "20:15:00",
+      "howrah": "22:35:00"
+    },
+    "stations": [
+      "njp",
+      "kishanganj",
+      "barsoi",
+      "malda",
+      "bolpur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "3",
+    "train_no": 22895,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "06:10:00",
+      "kharagpur": "07:38:00",
+      "balasore": "08:48:00",
+      "bhadrak": "09:30:00",
+      "jajpur": "09:50:00",
+      "cuttack": "10:50:00",
+      "bhubaneswar": "11:28:00",
+      "khurda": "11:50:00",
+      "puri": "13:00:00"
+    },
+    "stations": [
+      "howrah",
+      "kharagpur",
+      "balasore",
+      "bhadrak",
+      "jajpur",
+      "cuttack",
+      "bhubaneswar",
+      "khurda",
+      "puri"
+    ]
+  },
+  {
+    "train_id": "4",
+    "train_no": 22896,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "puri": "13:50:00",
+      "khurda": "14:40:00",
+      "bhubaneswar": "15:02:00",
+      "cuttack": "15:35:00",
+      "jajpur": "16:25:00",
+      "bhadrak": "16:50:00",
+      "balasore": "17:35:00",
+      "kharagpur": "19:00:00",
+      "howrah": "20:30:00"
+    },
+    "stations": [
+      "puri",
+      "khurda",
+      "bhubaneswar",
+      "cuttack",
+      "jajpur",
+      "bhadrak",
+      "balasore",
+      "kharagpur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "5",
+    "train_no": 22347,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "07:45:00",
+      "durgapur": "09:10:00",
+      "asansol": "09:35:00",
+      "jamtara": "10:15:00",
+      "madhupur": "10:50:00",
+      "jasidih": "11:15:00",
+      "jha": "12:05:00",
+      "kiul": "12:45:00",
+      "mokama": "13:15:00",
+      "patna": "14:15:00"
+    },
+    "stations": [
+      "howrah",
+      "durgapur",
+      "asansol",
+      "jamtara",
+      "madhupur",
+      "jasidih",
+      "jha",
+      "kiul",
+      "mokama",
+      "patna"
+    ]
+  },
+  {
+    "train_id": "6",
+    "train_no": 22348,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "patna": "08:00:00",
+      "mokama": "08:45:00",
+      "kiul": "09:15:00",
+      "jha": "09:50:00",
+      "jasidih": "10:35:00",
+      "madhupur": "11:00:00",
+      "jamtara": "11:35:00",
+      "asansol": "12:15:00",
+      "durgapur": "12:40:00",
+      "howrah": "14:35:00"
+    },
+    "stations": [
+      "patna",
+      "mokama",
+      "kiul",
+      "jha",
+      "jasidih",
+      "madhupur",
+      "jamtara",
+      "asansol",
+      "durgapur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "7",
+    "train_no": 20897,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "06:20:00",
+      "kharagpur": "07:45:00",
+      "tatanagar": "09:10:00",
+      "chandil": "09:50:00",
+      "muri": "10:45:00",
+      "ranchi": "13:20:00"
+    },
+    "stations": [
+      "howrah",
+      "kharagpur",
+      "tatanagar",
+      "chandil",
+      "muri",
+      "ranchi"
+    ]
+  },
+  {
+    "train_id": "8",
+    "train_no": 20898,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "ranchi": "06:00:00",
+      "muri": "07:05:00",
+      "chandil": "08:05:00",
+      "tatanagar": "08:50:00",
+      "kharagpur": "10:35:00",
+      "howrah": "13:10:00"
+    },
+    "stations": [
+      "ranchi",
+      "muri",
+      "chandil",
+      "tatanagar",
+      "kharagpur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "9",
+    "train_no": 20871,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "06:00:00",
+      "kharagpur": "07:25:00",
+      "tatanagar": "08:55:00",
+      "chakradharpur": "09:50:00",
+      "rourkela": "11:45:00"
+    },
+    "stations": [
+      "howrah",
+      "kharagpur",
+      "tatanagar",
+      "chakradharpur",
+      "rourkela"
+    ]
+  },
+  {
+    "train_id": "10",
+    "train_no": 20872,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "rourkela": "13:40:00",
+      "chakradharpur": "15:10:00",
+      "tatanagar": "16:15:00",
+      "kharagpur": "17:55:00",
+      "howrah": "19:40:00"
+    },
+    "stations": [
+      "rourkela",
+      "chakradharpur",
+      "tatanagar",
+      "kharagpur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "11",
+    "train_no": 22303,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "06:45:00",
+      "durgapur": "08:15:00",
+      "asansol": "08:40:00",
+      "dhanbad": "09:30:00",
+      "koderma": "11:10:00",
+      "gaya": "12:30:00"
+    },
+    "stations": [
+      "howrah",
+      "durgapur",
+      "asansol",
+      "dhanbad",
+      "koderma",
+      "gaya"
+    ]
+  },
+  {
+    "train_id": "12",
+    "train_no": 22304,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "gaya": "15:15:00",
+      "koderma": "16:25:00",
+      "dhanbad": "18:05:00",
+      "asansol": "18:55:00",
+      "durgapur": "19:20:00",
+      "howrah": "21:00:00"
+    },
+    "stations": [
+      "gaya",
+      "koderma",
+      "dhanbad",
+      "asansol",
+      "durgapur",
+      "howrah"
+    ]
+  },
+  {
+    "train_id": "13",
+    "train_no": 22309,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "07:45:00",
+      "bolpur": "09:13:00",
+      "rampurhat": "10:00:00",
+      "dumka": "11:03:00",
+      "nonihat": "11:25:00",
+      "hansdiha": "11:46:00",
+      "mandarhill": "12:12:00",
+      "barahat": "12:27:00",
+      "bhagalpur": "13:03:00",
+      "jamalpur": "14:15:00"
+    },
+    "stations": [
+      "howrah",
+      "bolpur",
+      "rampurhat",
+      "dumka",
+      "nonihat",
+      "hansdiha",
+      "mandarhill",
+      "barahat",
+      "bhagalpur",
+      "jamalpur"
+    ]
+  },
+  {
+    "train_id": "14",
+    "train_no": 22310,
+    "seats": [
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "jamalpur": "15:30:00",
+      "bhagalpur": "16:30:00",
+      "barahat": "17:02:00",
+      "mandarhill": "17:16:00",
+      "hansdiha": "17:40:00",
+      "nonihat": "18:00:00",
+      "dumka": "18:22:00",
+      "rampurhat": "19:22:00",
+      "bolpur": "20:08:00",
+      "howrah": "21:55:00"
+    },
+    "stations": [
+      "jamalpur",
+      "bhagalpur",
+      "barahat",
+      "mandarhill",
+      "hansdiha",
+      "nonihat",
+      "dumka",
+      "rampurhat",
+      "bolpur",
+      "howrah"
+    ]
+  }
+]
